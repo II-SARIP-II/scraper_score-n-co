@@ -1,4 +1,4 @@
-#Description
+# Description
 
 Scrap the score'n'co site to get your favorite team data of wins, looses and their goals.
 
@@ -6,7 +6,7 @@ Scrap the score'n'co site to get your favorite team data of wins, looses and the
 It creates a csv of the matchs with the data and then create an image that you could save or not
 
 
-#Instruction
+# Instruction
 
 > uv sync
 install libraries
@@ -24,7 +24,7 @@ display data from senior 2
 get and show data at the same time
 
 
-#teams.csv
+# teams.csv
 
 ```csv
 senior-1,https://scorenco.com/football/clubs/fc-franchevillois-2th2/1-2w0f, SENIOR 1
